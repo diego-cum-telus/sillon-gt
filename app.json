@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "sillon-gt",
+    "name": "Sillón",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.sillongt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.sillongt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Corte de Cabello",
+    "detail": "30 min",
+    "price": 50,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Barba Natural",
+    "detail": "30 min",
+    "price": 45,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Corte + Barba",
+    "detail": "30 min",
+    "price": 75,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Afeitado Completo",
+    "detail": "30 min",
+    "price": 60,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Peinado Estilo",
+    "detail": "30 min",
+    "price": 55,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Tratamiento Cabello",
+    "detail": "30 min",
+    "price": 85,
+    "zone": "Zona 4"
+  }
+]
